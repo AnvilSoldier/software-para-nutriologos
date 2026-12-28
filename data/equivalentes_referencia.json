@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "title": "Valores promedio de referencia nutricional por grupo de porción equivalente",
+    "edition": "2027",
+    "note": "Promedios didácticos estándar para construcción rápida de cuadro dietosintético. No utiliza marcas registradas.",
+    "full_database_url": "https://vidanutritiva.com/"
+  },
+  "groups": [
+    { "id": "verduras", "name": "Verduras", "kcal": 25, "proteinG": 2, "fatG": 0, "carbsG": 4 },
+    { "id": "frutas", "name": "Frutas", "kcal": 60, "proteinG": 0, "fatG": 0, "carbsG": 15 },
+    { "id": "cereales_sg", "name": "Cereales sin grasa", "kcal": 70, "proteinG": 2, "fatG": 0, "carbsG": 15 },
+    { "id": "cereales_cg", "name": "Cereales con grasa", "kcal": 115, "proteinG": 2, "fatG": 5, "carbsG": 15 },
+    { "id": "leguminosas", "name": "Leguminosas", "kcal": 120, "proteinG": 8, "fatG": 1, "carbsG": 20 },
+    { "id": "aoa_muy_bajo", "name": "Proteína animal muy baja en grasa", "kcal": 40, "proteinG": 7, "fatG": 1, "carbsG": 0 },
+    { "id": "aoa_bajo", "name": "Proteína animal baja en grasa", "kcal": 55, "proteinG": 7, "fatG": 3, "carbsG": 0 },
+    { "id": "aoa_mod", "name": "Proteína animal moderada en grasa", "kcal": 75, "proteinG": 7, "fatG": 5, "carbsG": 0 },
+    { "id": "leche_des", "name": "Lácteos descremados", "kcal": 95, "proteinG": 9, "fatG": 2, "carbsG": 12 },
+    { "id": "leche_ent", "name": "Lácteos enteros", "kcal": 150, "proteinG": 9, "fatG": 8, "carbsG": 12 },
+    { "id": "grasas_sp", "name": "Aceites y grasas sin proteína", "kcal": 45, "proteinG": 0, "fatG": 5, "carbsG": 0 },
+    { "id": "grasas_cp", "name": "Grasas con proteína (oleaginosas)", "kcal": 70, "proteinG": 3, "fatG": 5, "carbsG": 3 }
+  ]
+}
