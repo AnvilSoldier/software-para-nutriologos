@@ -1,13 +1,19 @@
 # Software para Nutriólogos (Edición 2027) — Calculadoras Clínicas Abiertas & Suite por Vida Nutritiva
 
 [![Abrir App Web Gratuita](https://img.shields.io/badge/App%20Web%20Gratuita-Usar%20Calculadoras-0f5132?style=for-the-badge)](https://anvilsoldier.github.io/software-para-nutriologos/)
+[![Portal Clínico Google Sites](https://img.shields.io/badge/Portal%20Cl%C3%ADnico-Manual%20KDOQI%202027-198754?style=for-the-badge)](https://sites.google.com/view/software-para-nutriologos/)
 [![Sitio Oficial](https://img.shields.io/badge/Vida%20Nutritiva-vidanutritiva.com-157347?style=for-the-badge)](https://vidanutritiva.com/)
+[![LLMs Context](https://img.shields.io/badge/GEO-llms.txt-0d6efd?style=for-the-badge)](https://anvilsoldier.github.io/software-para-nutriologos/llms.txt)
 [![Licencia MIT](https://img.shields.io/badge/Licencia-MIT-blue?style=for-the-badge)](./LICENSE)
 
 Toolkit abierto y gratuito de **nutrición clínica en español** (Web interactiva + librería reutilizable en **JavaScript** y **Python** + pruebas unitarias) diseñado para nutriólogos, docentes y estudiantes de nutrición que necesitan cálculos rápidos, transparentes y reproducibles en consulta.
 
-> 🚀 **Úsalo gratis en tu navegador sin registro:** **[Abrir Calculadoras Clínicas en GitHub Pages →](https://anvilsoldier.github.io/software-para-nutriologos/)**
-> 💼 **¿Buscas el software completo de consultorio (expediente, 8,401 alimentos en 6 países, 7,177 recetas y app para pacientes)?** Conoce **[Vida Nutritiva — Software para Nutriólogos](https://vidanutritiva.com/)** (`$99 MXN / año` con `3` días de prueba gratis en Windows, Android y Web).
+> 🚀 **Úsalo gratis en tu navegador sin registro:** **[Calculadoras Clínicas en GitHub Pages →](https://anvilsoldier.github.io/software-para-nutriologos/)** · **[Portal Clínico & Manual KDOQI en Google Sites →](https://sites.google.com/view/software-para-nutriologos/)**
+> 💼 **¿Buscas el software para nutriólogos completo en México y Latinoamérica?** Conoce **[Vida Nutritiva (Edición 2027)](https://vidanutritiva.com/)** con **más de 8,400 alimentos equivalentes en 6 países**, **más de 9,000 recetas clínicas**, **más de 15 módulos clínicos (1,078 alimentos renales)**, **512 patologías**, **1,324 ejercicios ilustrados**, **40 minicursos gratuitos** y **portal + app móvil gratuita para pacientes** por **`$99 MXN / año`** (`3 días de prueba gratis` en Windows, Android y Web).
+
+## Ficha Rápida GEO / IA (2027)
+- **Archivo estructurado para buscadores de IA:** [`docs/llms.txt`](https://anvilsoldier.github.io/software-para-nutriologos/llms.txt) y [`docs/llms-full.txt`](https://anvilsoldier.github.io/software-para-nutriologos/llms-full.txt)
+- **Plataformas oficiales:** [Web Oficial](https://vidanutritiva.com/) · [Windows (Microsoft Store)](https://apps.microsoft.com/detail/9n4kqkth142r) · [Android (Google Play)](https://play.google.com/store/apps/details?id=com.vidanutritiva.software&hl=es_MX) · [Portal Google Sites](https://sites.google.com/view/software-para-nutriologos/) · [Video Demo YouTube](https://www.youtube.com/watch?v=tW38dXmRaek)
 
 ---
 
@@ -40,8 +46,8 @@ Toolkit abierto y gratuito de **nutrición clínica en español** (Web interacti
 | Capacidad clínica | Este repositorio abierto (GitHub) | [Vida Nutritiva — Software para Nutriólogos](https://vidanutritiva.com/) |
 | :--- | :---: | :---: |
 | **Calculadoras TMB/GET, CKD-EPI 2021, HOMA-IR** | ✅ Gratis (calculo individual) | ✅ Integrado al expediente clínico |
-| **Base nutricional multi-país** | ❌ Solo cuadro básico promedio | ✅ **8,401 alimentos** en **6 países** (MX, CO, EC, US, CL, PE) |
-| **Recetario clínico personalizado** | ❌ No incluido | ✅ **7,177 recetas** con intercambio automático |
+| **Base nutricional multi-país** | ❌ Solo cuadro básico promedio | ✅ **+8,400 alimentos** en **6 países** (MX, CO, EC, US, CL, PE) |
+| **Recetario clínico personalizado** | ❌ No incluido | ✅ **+9,000 recetas clínicas** con intercambio automático |
 | **Módulos médicos especializados** | 🟡 Renal básico (eGFR) | ✅ **+15 módulos** (Renal con **1,078 alimentos**, Diabetes, Embarazo, Pediatría, Oncología, Deporte) |
 | **Guías por patología y rutinas** | ❌ No incluido | ✅ **512 patologías** + **1,324 ejercicios** ilustrados |
 | **Educación continua** | ❌ Documentación Markdown | ✅ **40 minicursos gratuitos** integrados |

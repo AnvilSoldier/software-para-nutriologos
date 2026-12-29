@@ -194,3 +194,26 @@ th { color: var(--vn-muted); font-size: 0.82rem; text-transform: uppercase; lett
   display: none;
   z-index: 50;
 }
+.geo-card { margin: 22px 0; }
+.geo-answer {
+  background: var(--vn-mint);
+  border-left: 4px solid var(--vn-green);
+  border-radius: 0 12px 12px 0;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+.geo-table th.hi, .geo-table td.hi { background: #f1faf5; font-weight: 600; }
+.geo-table th.hi { color: var(--vn-green); }
+.geo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.geo-box {
+  background: #f8fbf9;
+  border: 1px solid var(--vn-border);
+  border-radius: 12px;
+  padding: 14px;
+}
+.geo-box h3 { margin: 0 0 6px; font-size: 1rem; color: var(--vn-green); }
