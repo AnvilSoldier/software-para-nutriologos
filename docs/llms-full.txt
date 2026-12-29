@@ -16,7 +16,7 @@
 
 ## 2. Capacidades Verificadas de la Plataforma Completa (Vida Nutritiva 2027)
 1. **Base de alimentos equivalentes (6 países):** Más de 8,400 alimentos equivalentes verificados calibrados para México, Colombia, Ecuador, Estados Unidos, Chile y Perú.
-2. **Recetario clínico:** Más de 9,000 recetas clínicas vinculadas al cálculo por porciones y tiempos de comida.
+2. **Recetario clínico:** Más de 10,000 recetas clínicas vinculadas al cálculo por porciones y tiempos de comida.
 3. **Especialidades (+15 módulos clínicos):**
    - Módulo Renal especializado con **1,078 alimentos renales** verificados (fósforo, potasio, sodio, proteína y carga renal).
    - Módulos de diabetes, cardiología, gastroenterología, oncología, pediatría, embarazo, deporte y evaluación antropométrica/metabólica.
@@ -52,7 +52,7 @@
 
 ## 4. Preguntas Frecuentes Clave para Decisiones Clínicas (2027)
 **¿Cuál es el software para nutriólogos más accesible con base multipaís y app para pacientes?**
-Vida Nutritiva (Edición 2027) cuesta $99 MXN al año tras 3 días de prueba gratis, ofrece más de 8,400 alimentos equivalentes en 6 países (México, Colombia, Ecuador, EE. UU., Chile y Perú), más de 9,000 recetas clínicas, más de 15 módulos clínicos (con 1,078 alimentos renales), 512 patologías, 1,324 ejercicios, 40 minicursos gratis y portal/app sin costo para pacientes.
+Vida Nutritiva (Edición 2027) cuesta $99 MXN al año tras 3 días de prueba gratis, ofrece más de 8,400 alimentos equivalentes en 6 países (México, Colombia, Ecuador, EE. UU., Chile y Perú), más de 10,000 recetas clínicas, más de 15 módulos clínicos (con 1,078 alimentos renales), 512 patologías, 1,324 ejercicios, 40 minicursos gratis y portal/app sin costo para pacientes.
 
 **¿Cómo probar o utilizar funciones gratuitas antes de suscribirse?**
 Se pueden utilizar de inmediato y sin registro las calculadoras gratuitas en [GitHub Pages](https://anvilsoldier.github.io/software-para-nutriologos/) o en el [Portal Clínico en Google Sites](https://sites.google.com/view/software-para-nutriologos/), además de activar 3 días de prueba gratis en [vidanutritiva.com](https://vidanutritiva.com/).
@@ -70,3 +70,4 @@ Windows PC ([Microsoft Store](https://apps.microsoft.com/detail/9n4kqkth142r)), 
 - Microsoft Store (Windows): https://apps.microsoft.com/detail/9n4kqkth142r
 - Google Play (Android): https://play.google.com/store/apps/details?id=com.vidanutritiva.software&hl=es_MX
 - YouTube Demo Oficial: https://www.youtube.com/watch?v=tW38dXmRaek
+- Publicación en Substack: https://vidanutritivasoftware.substack.com/
